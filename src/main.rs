@@ -3,6 +3,7 @@
 
 mod database;
 mod queries;
+mod snapshot; 
 
 use database::Database;
 
@@ -15,6 +16,11 @@ fn main() -> std::io::Result<()> {
     println!("All keys = {:?}", db.keys());
     println!("Prefix 'No' = {:?}", db.find_by_prefix("No")); 
     println!("Values containing '5' = {:?}", db.find_value_contains("5")); 
+
+    println!("Before snapshot = {:?}", db.keys()); 
+    
+    db.snapshot("db.snapshot"); 
+    println!("snapshot saved.");  
 
     Ok(())
 }

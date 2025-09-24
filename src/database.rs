@@ -8,7 +8,7 @@ use std::path::Path;
 
 pub struct Database {
     pub(crate) map: HashMap<String, String>, 
-    log: File, 
+    pub(crate) log: File, 
 }
 
 impl Database { 
