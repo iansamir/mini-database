@@ -1,0 +1,8 @@
+/target
+**/*.rs.bk
+
+db.log
+db.snapshot
+
+.DS_Store
+*.swp
